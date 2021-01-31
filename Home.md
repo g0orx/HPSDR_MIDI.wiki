@@ -18,4 +18,8 @@ A simple 2 layer PCB has been designed and the Gerber files to manufacture it ar
 
 ![PCB Front](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.1-front.png)
 
-![PCB Front](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.1-back.png)
+![PCB Back](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.1-back.png)
+
+## Early Prototype
+
+![Early Prototype](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.0.png)
