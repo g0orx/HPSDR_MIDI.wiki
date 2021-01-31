@@ -23,3 +23,7 @@ A simple 2 layer PCB has been designed and the Gerber files to manufacture it ar
 ## Early Prototype
 
 ![Early Prototype](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.0.png)
+
+## linHPSDR MIDI Dialog
+
+![linHPSDR MIDI Dialog](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/linhpsdr-MIDI.png)
