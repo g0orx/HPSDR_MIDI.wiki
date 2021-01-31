@@ -10,4 +10,4 @@ There are 28 push button switches and an additional switch with an LED that is u
 
 All 7 encoders and 28 switches can be configured in the application software.  It has been tested with piHPSDR, linHPSDR, PowerSDR and Thetis.
 
-![PCB Front](photos/MIDI-1.1-front.png)
+![PCB Front](https://github.com/g0orx/HPSDR_MIDI/photos/MIDI-1.1-front.png)
