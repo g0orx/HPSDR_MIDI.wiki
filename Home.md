@@ -12,7 +12,7 @@ There are 2 connectors that will allow a foot switch and a CW paddle to be conne
 
 The PCB includes pads for pull up resistors, but they are not required as the Arduino Due has internal pull up resistors that are enabled in the sketch.
 
-All 7 encoders and 28 switches can be configured in the application software in addition to the external foot switch and CW paddle.  It has been tested with piHPSDR, linHPSDR, PowerSDR and Thetis.
+All 7 encoders and 28 switches can be configured in the application software in addition to the external foot switch and CW paddle.  It has been tested with piHPSDR, linHPSDR.
 
 ## PCB
 
