@@ -18,9 +18,9 @@ All 7 encoders and 28 switches can be configured in the application software in 
 
 A simple 2 layer PCB has been designed and the Gerber files to manufacture it are included.  The board is designed to fit a Hammond 1455P2201 series enclosure.
 
-![PCB Front](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.2-front.png)
+![PCB Front](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/midi-1.2-front.png)
 
-![PCB Back](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/MIDI-1.2-back.png)
+![PCB Back](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/midi-1.2-back.png)
 
 ## Early Prototype
 
