@@ -18,7 +18,7 @@ It has currently been tested with piHPSDR, linHPSDR.
 
 ## PCB
 
-A simple 2 layer PCB has been designed and the Gerber files to manufacture it are included.  The board is designed to fit a Hammond 1455P2201 series enclosure.
+A simple 2 layer PCB has been designed and the Gerber files to manufacture it are included.  The board is designed to fit a Hammond 1455R2201 series enclosure.
 
 ![PCB Front](https://github.com/g0orx/HPSDR_MIDI/blob/main/photos/midi-1.2-front.png)
 
